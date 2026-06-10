@@ -1,0 +1,20 @@
+report_date,account_id,account_name,custodian,asset_id,asset_name,asset_type,exchange,sector,currency,quantity,price,value,source
+2026-06-09,ACC001,Horizon Capital Partners,HDFC Custody,RELIANCE,Reliance Industries Ltd,Equity,NSE,Energy,INR,427,2864.16,1222994.76,TradFi
+2026-06-09,ACC001,Horizon Capital Partners,HDFC Custody,AAPL,Apple Inc,Equity,NYSE,Technology,USD,102,184.74,18843.91,TradFi
+2026-06-09,ACC001,Horizon Capital Partners,HDFC Custody,HDFC,HDFC Bank Ltd,Equity,NSE,Finance,INR,396,1690.88,669588.94,TradFi
+2026-06-09,ACC001,Horizon Capital Partners,HDFC Custody,USTRE2028,US Treasury 2028,Bond,OTC,Government,USD,429,98.68,42333.89,TradFi
+2026-06-09,ACC001,Horizon Capital Partners,HDFC Custody,TCS,Tata Consultancy Services,Equity,NSE,Technology,INR,329,3791.1,1247272.61,TradFi
+2026-06-09,ACC002,Pinnacle Asset Management,SBI Custody,SBIMF,SBI Bluechip Fund,MutualFund,BSE,Diversified,INR,161,82.21,13235.34,TradFi
+2026-06-09,ACC002,Pinnacle Asset Management,SBI Custody,GOOGL,Alphabet Inc,Equity,NASDAQ,Technology,USD,169,177.76,30042.05,TradFi
+2026-06-09,ACC002,Pinnacle Asset Management,SBI Custody,RELIANCE,Reliance Industries Ltd,Equity,NSE,Energy,INR,308,2871.87,884536.54,TradFi
+2026-06-09,ACC002,Pinnacle Asset Management,SBI Custody,USTRE2028,US Treasury 2028,Bond,OTC,Government,USD,358,96.74,34634.23,TradFi
+2026-06-09,ACC002,Pinnacle Asset Management,SBI Custody,GSEC2030,Govt of India Bond 2030,Bond,BSE,Government,INR,63,99.03,6239.17,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,HDFC,HDFC Bank Ltd,Equity,NSE,Finance,INR,407,1672.21,680591.34,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,USTRE2028,US Treasury 2028,Bond,OTC,Government,USD,266,96.75,25734.78,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,GOOGL,Alphabet Inc,Equity,NASDAQ,Technology,USD,224,175.42,39294.85,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,HDFCMF,HDFC Balanced Fund,MutualFund,BSE,Diversified,INR,192,63.85,12260.06,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,GSEC2030,Govt of India Bond 2030,Bond,BSE,Government,INR,129,96.8,12487.32,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,AAPL,Apple Inc,Equity,NYSE,Technology,USD,160,183.96,29433.56,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,INFY,Infosys Ltd,Equity,NSE,Technology,INR,440,1435.31,631538.14,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,RELIANCE,Reliance Industries Ltd,Equity,NSE,Energy,INR,222,2858.96,634688.24,TradFi
+2026-06-09,ACC003,BlueStar Wealth Fund,ICICI Custody,SBIMF,SBI Bluechip Fund,MutualFund,BSE,Diversified,INR,102,81.65,8328.48,TradFi

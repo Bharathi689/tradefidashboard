@@ -1,0 +1,5 @@
+name,type,wallet_id,asset,amount,value_usd
+Uniswap V3,DEX,0xA1b2...F3c4,ETH,3.5,11900
+Aave V3,Lending,0xA1b2...F3c4,USDC,25000.0,25000
+Uniswap V3,DEX,0xD5e6...G7h8,WBTC,0.5,33400
+Aave V3,Lending,0xJ9k0...L1m2,MATIC,50000.0,36000
